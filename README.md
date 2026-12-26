@@ -4,6 +4,8 @@
 **Registration number:** 26BIT0138  
 **Domain:** Technical — Machine Learning
 
+Deployed app link: https://plant-disease-detection-hari-srinivasan-26bit0138.streamlit.app/
+
 ## Project description (under 60 words)
 A Streamlit image-classification app that analyzes an uploaded plant-leaf photo and displays the five most likely crop/disease categories using a pretrained MobileNetV2 model. It covers 38 PlantVillage classes, including several crops relevant to India, and highlights uncertain predictions. Results are educational screening estimates, not a confirmed diagnosis or treatment recommendation.
 
